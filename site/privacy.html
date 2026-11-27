@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How KeenKit Image Saver for Chrome and Microsoft Edge and the local image converter handle your data.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Privacy policy | KeenKit Image Saver</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="index.html"><img src="icon.svg" alt="" width="36" height="36">KeenKit Image Saver</a>
+      <nav aria-label="Main"><a href="index.html">Converter</a></nav>
+    </div>
+  </header>
+  <main class="wrap policy">
+    <h1>Privacy policy</h1>
+    <p class="muted">Effective November 26, 2026</p>
+    <p>This policy applies to KeenKit Image Saver for Chrome and Microsoft Edge, as well as to the KeenKit image converter. The Chrome and Microsoft Edge packages are identical.</p>
+    <section>
+      <h2>Extension</h2>
+      <p>Choosing an Image Saver command authorizes the extension to download only that selected image again from the site it came from over HTTPS. Before the first refetch, Image Saver explains what it sends and lets you continue or cancel. It remembers your acknowledgement in local extension storage. Nothing is sent to KeenKit.</p>
+      <p>Image Saver uses the selected image URL and the page or frame address. Requests omit referrers and credentials by default. After a same-origin HTTPS request returns an authorization error, you may choose to retry using your existing session. Your browser can then send cookies or other session credentials to that same HTTPS origin for the one request. The extension never reads those credentials.</p>
+      <p>A failed cross-origin read can offer a credential-free retry. Your browser grants access to all paths on the specified HTTPS host and port. The extension retries only the selected URL. It removes any grant it added when the read finishes or the request is cancelled or expires, and preserves preexisting access. If cleanup is interrupted, the extension tries again. Your browser may remember your prior approval. Image Saver stops at redirects. The source site can receive ordinary request information such as your IP address.</p>
+      <p>Your browser converts the retrieved image on your device. It can differ from the image shown on the page. The extension saves it as a download or writes a PNG to your clipboard when you click Copy PNG. Your JPG quality preference stays in local extension storage. Pending requests expire after five minutes. Pending URLs are deleted from session storage when the request is used, cancelled, or the feedback tab is closed or left. For expired requests, stored URLs are deleted when your browser delivers the cleanup alarm, which may be delayed while the device sleeps. Converted images are temporary browser-managed data on the device, released after use when possible or when their five-minute cleanup runs. An origin and cleanup record can survive browser restarts until the native permission request has settled and the extension confirms that any access it added is gone. Your browser manages its own download history and permission settings.</p>
+      <p>KeenKit receives no images, image URLs, or browsing history. The extension has no analytics, tracking, accounts, or third-party processing services. KeenKit Image Saver’s use of information from Chrome APIs adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+    </section>
+    <section>
+      <h2>Web converter</h2>
+      <p>Your browser reads the file you choose and converts it locally. The converter never uploads it. It makes the preview from the decoded image on your device. The page includes no tracking scripts or analytics and creates no cookies. The web host receives ordinary requests for the page and its assets.</p>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>KeenKit Image Saver</span><a href="index.html">Image converter</a></footer>
+</body>
+</html>

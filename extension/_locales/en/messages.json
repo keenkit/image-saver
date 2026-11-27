@@ -1,0 +1,185 @@
+{
+  "extension_name": {
+    "message": "KeenKit Image Saver"
+  },
+  "extension_description": {
+    "message": "Save a selected image as PNG, JPG, or WebP, or copy it as PNG. Conversion happens on your device."
+  },
+  "menu_png": {
+    "message": "Save image as PNG"
+  },
+  "menu_jpg": {
+    "message": "Save image as JPG"
+  },
+  "menu_webp": {
+    "message": "Save image as WebP"
+  },
+  "menu_copy": {
+    "message": "Copy image as PNG"
+  },
+  "options_title": {
+    "message": "Image Saver settings"
+  },
+  "settings_label": {
+    "message": "JPG quality"
+  },
+  "settings_help": {
+    "message": "Higher quality preserves more detail and makes larger files. Transparent areas become white in JPG."
+  },
+  "quality_percent": {
+    "message": "$VALUE$%",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "save_settings": {
+    "message": "Save settings"
+  },
+  "settings_saved": {
+    "message": "Settings saved."
+  },
+  "settings_error": {
+    "message": "The settings could not be saved. Try again."
+  },
+  "settings_read_error": {
+    "message": "The settings could not be loaded."
+  },
+  "menu_heading": {
+    "message": "From the image menu"
+  },
+  "menu_instructions": {
+    "message": "Right-click an image on a web page to save it or prepare a PNG. To copy, click Copy PNG in the Image Saver tab when it is ready."
+  },
+  "local_note": {
+    "message": "Images are converted on your device."
+  },
+  "feedback_title": {
+    "message": "Image Saver"
+  },
+  "refetch_title": {
+    "message": "Download this image again?"
+  },
+  "refetch_detail": {
+    "message": "To convert this image, KeenKit downloads it again from the site it came from. Nothing is sent to KeenKit."
+  },
+  "refetch_button": {
+    "message": "Continue"
+  },
+  "allow_button": {
+    "message": "Allow site access and retry"
+  },
+  "allow_title": {
+    "message": "Retry with site access?"
+  },
+  "allow_detail": {
+    "message": "The read from $ORIGIN$ failed. You can try again by allowing Chrome access to all paths on this scheme, host, and port. Image Saver requests only the selected image, without credentials, and removes any access it adds when the read finishes. The retry may still fail.",
+    "placeholders": {
+      "origin": {
+        "content": "$1"
+      }
+    }
+  },
+  "permission_denied": {
+    "message": "Site access was declined. You can cancel or try again."
+  },
+  "working": {
+    "message": "Preparing image…"
+  },
+  "download_started": {
+    "message": "Download started."
+  },
+  "copy_title": {
+    "message": "Copy image as PNG"
+  },
+  "copy_working": {
+    "message": "Copying the image to your clipboard…"
+  },
+  "copy_ok": {
+    "message": "Image copied as PNG."
+  },
+  "copy_button": {
+    "message": "Copy PNG"
+  },
+  "copy_error": {
+    "message": "The clipboard is unavailable. Focus this tab and click Copy PNG to try again."
+  },
+  "job_missing": {
+    "message": "This request has expired. Right-click the image to try again."
+  },
+  "error_title": {
+    "message": "Image unavailable"
+  },
+  "error_unreadable": {
+    "message": "This source could not be read. It may be protected or unavailable."
+  },
+  "error_insecure_source": {
+    "message": "Image Saver can only download images again over HTTPS."
+  },
+  "error_blob_gone": {
+    "message": "This temporary image could not be read. Reload the page and try again."
+  },
+  "error_too_large": {
+    "message": "Images must fit the 24 MiB input and 24 megapixel limits, with no side greater than 16,384 pixels. SVGs and data URLs have additional size limits."
+  },
+  "error_decode": {
+    "message": "Chrome could not open this image. It may be damaged or use an unsupported format or SVG feature."
+  },
+  "error_download": {
+    "message": "Chrome could not start the download. Check your browser’s download settings and try again."
+  },
+  "error_convert": {
+    "message": "The image could not be converted. Try another format or a smaller image."
+  },
+  "source_note": {
+    "message": "The command uses the image address and the page or frame address. It can download only the selected HTTPS image again, without a referrer or credentials. Image Saver shows a notice before the first refetch and remembers your acknowledgement. A sign-in retry uses your session on the same HTTPS site only after you choose it. The retrieved image can differ from the displayed image."
+  },
+  "source_brief": {
+    "message": "Image Saver converts the retrieved source on your device."
+  },
+  "filename_note": {
+    "message": "Download names are based on the source URL when available."
+  },
+  "limited_use": {
+    "message": "KeenKit Image Saver’s use of information from Chrome APIs adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements."
+  },
+  "cancel_button": {
+    "message": "Cancel"
+  },
+  "cancelled": {
+    "message": "Request cancelled"
+  },
+  "session_button": {
+    "message": "Retry using my session"
+  },
+  "session_title": {
+    "message": "Retry with your signed-in session?"
+  },
+  "session_detail": {
+    "message": "The selected image returned an authorization error. If you retry, Chrome can send your existing cookies or other session credentials to $ORIGIN$ for this one image. Image Saver does not read them.",
+    "placeholders": {
+      "origin": {
+        "content": "$1"
+      }
+    }
+  },
+  "download_complete": {
+    "message": "Download complete."
+  },
+  "download_interrupted": {
+    "message": "Download interrupted."
+  },
+  "download_help": {
+    "message": "Open Chrome Downloads for the reason and available retry options."
+  },
+  "copy_ready": {
+    "message": "Your PNG is ready. Click Copy PNG to put it on your clipboard."
+  },
+  "error_busy": {
+    "message": "Image Saver is preparing another image. Try again once it finishes."
+  },
+  "error_redirect": {
+    "message": "This image address redirects. Image Saver did not follow it."
+  }
+}

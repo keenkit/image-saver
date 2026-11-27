@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title data-i18n="options_title"></title>
+  <link rel="stylesheet" href="ui.css">
+  <link rel="icon" href="icons/icon-32.png">
+  <script type="module" src="options.mjs"></script>
+</head>
+<body>
+  <header class="top"><div class="wrap brand">
+    <img src="icons/icon-48.png" alt="" width="36" height="36">
+    <span data-i18n="extension_name"></span>
+  </div></header>
+  <main class="wrap">
+    <h1 data-i18n="options_title"></h1>
+    <form class="panel" id="settings">
+      <div class="row">
+        <label for="quality" data-i18n="settings_label"></label>
+        <output for="quality" id="value"></output>
+      </div>
+      <input type="range" id="quality" min="1" max="100" step="1" value="90" aria-describedby="quality-help" disabled>
+      <p id="quality-help" data-i18n="settings_help"></p>
+      <div class="actions">
+        <button type="submit" data-i18n="save_settings" disabled></button>
+        <span role="status" id="status"></span>
+      </div>
+    </form>
+    <section class="tip" aria-labelledby="menu-heading">
+      <h2 id="menu-heading" data-i18n="menu_heading"></h2>
+      <p data-i18n="menu_instructions"></p>
+      <ul>
+        <li data-i18n="menu_png"></li><li data-i18n="menu_jpg"></li>
+        <li data-i18n="menu_webp"></li><li data-i18n="menu_copy"></li>
+      </ul>
+      <p data-i18n="source_note"></p>
+      <p data-i18n="filename_note"></p>
+    </section>
+    <footer><p data-i18n="local_note"></p><p data-i18n="limited_use"></p></footer>
+  </main>
+</body>
+</html>

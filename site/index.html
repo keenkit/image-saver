@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Convert WebP, AVIF, PNG, and JPG images to PNG, JPG, or WebP, free in your browser. Files stay on your device.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Free local image converter | KeenKit Image Saver</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <script type="module" src="converter.mjs"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="index.html"><img src="icon.svg" alt="" width="36" height="36">KeenKit Image Saver</a>
+      <nav aria-label="Main"><a href="privacy">Privacy</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <h1>Convert images locally.</h1>
+      <p>Turn WebP, AVIF, PNG, or JPG into the format you need.<br class="wide"> Your image stays in your browser.</p>
+    </div>
+    <section class="converter" aria-label="Image converter">
+      <div class="preview" id="drop-area">
+        <div class="empty" id="empty-preview" aria-hidden="true">
+          <img src="icon.svg" alt="" width="64" height="64">
+          <p>Drop an image here</p>
+        </div>
+        <canvas id="preview" role="img" aria-label="Selected image preview" hidden></canvas>
+      </div>
+      <div class="controls">
+        <div>
+          <label class="file-control">
+            <span>Choose image</span>
+            <input id="file" type="file" accept="image/webp,image/avif,image/png,image/jpeg,.webp,.avif,.png,.jpg,.jpeg" aria-describedby="file-help">
+          </label>
+          <p id="file-help" class="muted file-help">WebP, still AVIF, PNG, JPG · up to 24 MiB and 24 megapixels</p>
+          <div class="file-details" id="file-details" hidden>
+            <strong id="file-name"></strong>
+            <span id="dimensions" class="muted"></span>
+          </div>
+        </div>
+        <fieldset>
+          <legend>Output format</legend>
+          <div class="formats">
+            <label><input type="radio" name="format" value="png" checked><span>PNG</span></label>
+            <label><input type="radio" name="format" value="jpg"><span>JPG</span></label>
+            <label><input type="radio" name="format" value="webp"><span>WebP</span></label>
+          </div>
+        </fieldset>
+        <label id="quality-control" for="quality" hidden>
+          <span>JPG quality</span>
+          <output id="quality-value" for="quality">90%</output>
+          <input type="range" id="quality" min="1" max="100" value="90">
+        </label>
+        <button type="button" id="convert" disabled>Convert and download</button>
+        <p id="status" role="status"></p>
+      </div>
+    </section>
+    <section class="details" aria-label="About Image Saver">
+      <div>
+        <h2>From a web page</h2>
+        <p>With the KeenKit Chrome extension, right-click an image to save it as PNG, JPG, or WebP. To copy, choose Copy image as PNG, then click Copy PNG in the Image Saver tab.</p>
+      </div>
+      <div>
+        <h2>About output files</h2>
+        <p>JPG fills transparent areas with white. Animated inputs produce a single still image.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
